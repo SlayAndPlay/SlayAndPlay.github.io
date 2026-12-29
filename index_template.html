@@ -34,46 +34,35 @@
           {% endfor %}
         </ul>
       </div>
-      {% if image_path %}
-      <img class="hero-photo" src="{{ image_path }}" width="1600" height="1600" alt="Portrait of {{ name }}">
+      {% if time_saved %}
+      <section class="saved" aria-labelledby="saved-heading">
+        <h2 id="saved-heading">{{ time_saved_heading }}</h2>
+        {% for item in time_saved %}
+        <article class="saving"{% if item.live %} data-race{% endif %}>
+          <h3>{{ item.title }}</h3>
+          <div class="bar-row">
+            <span>Before</span>
+            <span class="track"><span class="bar bar-before" data-seconds="{{ item.before_seconds }}" style="width: 100%"></span></span>
+            <strong>{{ item.before_label }}</strong>
+          </div>
+          <div class="bar-row">
+            <span>Now</span>
+            <span class="track"><span class="bar bar-after" data-seconds="{{ item.after_seconds }}" style="width: {{ (item.after_seconds / item.before_seconds * 100) | round(2) }}%"></span></span>
+            <strong>{{ item.after_label }}</strong>
+          </div>
+          {% if item.live %}
+          <div class="race" hidden>
+            <button class="button" type="button">Run both lookups</button>
+            <p role="status">See the difference in real time.</p>
+          </div>
+          {% endif %}
+        </article>
+        {% endfor %}
+      </section>
       {% endif %}
     </header>
 
     <main id="main">
-      {% if time_saved %}
-      <section class="band saved" aria-labelledby="saved-heading">
-        <div class="wrap">
-          <h2 id="saved-heading">{{ time_saved_heading }}</h2>
-          {% for item in time_saved %}
-          <article class="saving"{% if item.live %} data-race{% endif %}>
-            <div>
-              <h3>{{ item.title }}</h3>
-              <p>{{ item.detail }}</p>
-            </div>
-            <div class="bars">
-              <div class="bar-row">
-                <span>Before</span>
-                <span class="track"><span class="bar bar-before" data-seconds="{{ item.before_seconds }}" style="width: 100%"></span></span>
-                <strong>{{ item.before_label }}</strong>
-              </div>
-              <div class="bar-row">
-                <span>Now</span>
-                <span class="track"><span class="bar bar-after" data-seconds="{{ item.after_seconds }}" style="width: {{ (item.after_seconds / item.before_seconds * 100) | round(2) }}%"></span></span>
-                <strong>{{ item.after_label }}</strong>
-              </div>
-              {% if item.live %}
-              <div class="race" hidden>
-                <button class="button" type="button">Run both lookups</button>
-                <p role="status">See the difference in real time.</p>
-              </div>
-              {% endif %}
-            </div>
-          </article>
-          {% endfor %}
-        </div>
-      </section>
-      {% endif %}
-
       {% if work_experience %}
       <section class="band" id="experience">
         <div class="wrap">

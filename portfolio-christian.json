@@ -2,7 +2,7 @@
   "name": "Christian Perez",
   "label": "Support Engineer",
   "headline": "I build automation and internal tools that make IT systems faster and more reliable.",
-  "image_path": "portfolio_media/headshot.jpg",
+  "image_path": "portfolio_media/social-preview.png",
   "url": "https://perezfamily.dev",
   "contact": {
     "email": "christian@perezfamily.dev",
@@ -18,7 +18,6 @@
   "time_saved": [
     {
       "title": "Checking a user’s account and devices",
-      "detail": "I rebuilt the Health Dashboard with React, TypeScript and FastAPI. It pulls from a dozen enterprise systems.",
       "before_label": "3 sec",
       "before_seconds": 3,
       "after_label": "0.3 sec",
@@ -27,7 +26,6 @@
     },
     {
       "title": "Starting the day",
-      "detail": "Custom Express APIs pass Citrix logging data to ServiceNow and an AI agent. That saves 213 hours a year.",
       "before_label": "45 min",
       "before_seconds": 2700,
       "after_label": "10 min",
@@ -35,7 +33,6 @@
     },
     {
       "title": "Updating hardware inventory",
-      "detail": "Slack workflows let the team log a change with an emoji reaction instead of typing it into a spreadsheet each week.",
       "before_label": "1 hour",
       "before_seconds": 3600,
       "after_label": "Under 5 min",
@@ -46,7 +43,7 @@
     {
       "company": "Millennium Management",
       "portfolio_highlights": [
-        "Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations.",
+        "Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations. It saves 213 hours a year.",
         "Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.",
         "Secured these apps with Entra ID single sign-on and JWT validation, and deployed the Health Dashboard as a Windows service behind nginx with TLS."
       ],
@@ -133,19 +130,19 @@
     "parts": [
       {
         "title": "The problem",
-        "text": "Global IT teams depended on an older dashboard to check a user’s account and devices. Lookups took about 3 seconds, and it had weekday outages."
+        "text": "Global IT teams depended on an older dashboard to check a user’s account and devices. I used it many times a day myself, so I felt every 3-second lookup and every weekday outage."
       },
       {
         "title": "The hard part",
-        "text": "Making it fast without losing anything. The new version had to keep the information people relied on and stay connected to a dozen other systems."
+        "text": "Making it fast without losing anything people relied on. I first tried getting user information from the Microsoft Graph API, but it was much slower than querying SQL."
       },
       {
         "title": "What I did",
-        "text": "I rebuilt it with React, TypeScript and FastAPI, and rewrote the old calls to other systems. I also trimmed the SQL queries so they return only the information the page needs."
+        "text": "I used SQL for those lookups instead and trimmed the queries to return only what the page needs. User data is cached every 12 hours, because its source only updates once a day. I also rewrote the old calls to the other systems, with a FastAPI backend and a React and TypeScript front end."
       },
       {
         "title": "The result",
-        "text": "Lookups now take about 0.3 seconds and the weekday outages are gone. The dashboard gets about 350 visits a day."
+        "text": "The weekday outages are gone, which made the biggest difference to the teams using it. Lookups take about 0.3 seconds, and the dashboard gets about 350 visits a day."
       }
     ]
   },
@@ -170,12 +167,12 @@
       "title": "macOS Secure Token Manager",
       "summary": "A script for enabling secure token, which makes hard drive encryption possible. Deployed to 500 Macs with Jamf.",
       "tools": "Bash",
-      "url": "https://github.com/SlayAndPlay/secureTokenManager",
+      "url": "",
       "diagram": "portfolio_media/secure-token.svg"
     },
     {
       "title": "LDAP/Google Apps Manager Wrapper",
-      "summary": "Consolidates user and group data into a single view, saving time and mouse clicks.",
+      "summary": "Brings user and group data into a single view. It saved our US team of five about 5 minutes on each incident.",
       "tools": "Bash",
       "url": "",
       "diagram": "portfolio_media/ldap-gam-wrapper.svg"

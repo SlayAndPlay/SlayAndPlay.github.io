@@ -10,8 +10,9 @@
     <meta property="og:description" content="I build automation and internal tools that make IT systems faster and more reliable.">
     <meta property="og:type" content="website">
     <meta property="og:url" content="https://perezfamily.dev/">
-    <meta property="og:image" content="https://perezfamily.dev/portfolio_media/headshot.jpg">
-    <meta property="og:image:alt" content="Portrait of Christian Perez">
+    <meta property="og:image" content="https://perezfamily.dev/portfolio_media/social-preview.png">
+    <meta property="og:image:alt" content="Christian Perez, Support Engineer. Work that takes less time now.">
+    <meta name="twitter:card" content="summary_large_image">
     <meta name="theme-color" content="#355e31">
 
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -71,74 +72,55 @@ GitHub</a></li>
 LinkedIn</a></li>
         </ul>
       </div>
-      <img class="hero-photo" src="portfolio_media/headshot.jpg" width="1600" height="1600" alt="Portrait of Christian Perez">
+      <section class="saved" aria-labelledby="saved-heading">
+        <h2 id="saved-heading">Work that takes less time now</h2>
+        <article class="saving" data-race>
+          <h3>Checking a user’s account and devices</h3>
+          <div class="bar-row">
+            <span>Before</span>
+            <span class="track"><span class="bar bar-before" data-seconds="3" style="width: 100%"></span></span>
+            <strong>3 sec</strong>
+          </div>
+          <div class="bar-row">
+            <span>Now</span>
+            <span class="track"><span class="bar bar-after" data-seconds="0.3" style="width: 10.0%"></span></span>
+            <strong>0.3 sec</strong>
+          </div>
+          <div class="race" hidden>
+            <button class="button" type="button">Run both lookups</button>
+            <p role="status">See the difference in real time.</p>
+          </div>
+        </article>
+        <article class="saving">
+          <h3>Starting the day</h3>
+          <div class="bar-row">
+            <span>Before</span>
+            <span class="track"><span class="bar bar-before" data-seconds="2700" style="width: 100%"></span></span>
+            <strong>45 min</strong>
+          </div>
+          <div class="bar-row">
+            <span>Now</span>
+            <span class="track"><span class="bar bar-after" data-seconds="600" style="width: 22.22%"></span></span>
+            <strong>10 min</strong>
+          </div>
+        </article>
+        <article class="saving">
+          <h3>Updating hardware inventory</h3>
+          <div class="bar-row">
+            <span>Before</span>
+            <span class="track"><span class="bar bar-before" data-seconds="3600" style="width: 100%"></span></span>
+            <strong>1 hour</strong>
+          </div>
+          <div class="bar-row">
+            <span>Now</span>
+            <span class="track"><span class="bar bar-after" data-seconds="300" style="width: 8.33%"></span></span>
+            <strong>Under 5 min</strong>
+          </div>
+        </article>
+      </section>
     </header>
 
     <main id="main">
-      <section class="band saved" aria-labelledby="saved-heading">
-        <div class="wrap">
-          <h2 id="saved-heading">Work that takes less time now</h2>
-          <article class="saving" data-race>
-            <div>
-              <h3>Checking a user’s account and devices</h3>
-              <p>I rebuilt the Health Dashboard with React, TypeScript and FastAPI. It pulls from a dozen enterprise systems.</p>
-            </div>
-            <div class="bars">
-              <div class="bar-row">
-                <span>Before</span>
-                <span class="track"><span class="bar bar-before" data-seconds="3" style="width: 100%"></span></span>
-                <strong>3 sec</strong>
-              </div>
-              <div class="bar-row">
-                <span>Now</span>
-                <span class="track"><span class="bar bar-after" data-seconds="0.3" style="width: 10.0%"></span></span>
-                <strong>0.3 sec</strong>
-              </div>
-              <div class="race" hidden>
-                <button class="button" type="button">Run both lookups</button>
-                <p role="status">See the difference in real time.</p>
-              </div>
-            </div>
-          </article>
-          <article class="saving">
-            <div>
-              <h3>Starting the day</h3>
-              <p>Custom Express APIs pass Citrix logging data to ServiceNow and an AI agent. That saves 213 hours a year.</p>
-            </div>
-            <div class="bars">
-              <div class="bar-row">
-                <span>Before</span>
-                <span class="track"><span class="bar bar-before" data-seconds="2700" style="width: 100%"></span></span>
-                <strong>45 min</strong>
-              </div>
-              <div class="bar-row">
-                <span>Now</span>
-                <span class="track"><span class="bar bar-after" data-seconds="600" style="width: 22.22%"></span></span>
-                <strong>10 min</strong>
-              </div>
-            </div>
-          </article>
-          <article class="saving">
-            <div>
-              <h3>Updating hardware inventory</h3>
-              <p>Slack workflows let the team log a change with an emoji reaction instead of typing it into a spreadsheet each week.</p>
-            </div>
-            <div class="bars">
-              <div class="bar-row">
-                <span>Before</span>
-                <span class="track"><span class="bar bar-before" data-seconds="3600" style="width: 100%"></span></span>
-                <strong>1 hour</strong>
-              </div>
-              <div class="bar-row">
-                <span>Now</span>
-                <span class="track"><span class="bar bar-after" data-seconds="300" style="width: 8.33%"></span></span>
-                <strong>Under 5 min</strong>
-              </div>
-            </div>
-          </article>
-        </div>
-      </section>
-
       <section class="band" id="experience">
         <div class="wrap">
           <h2>Experience</h2>
@@ -149,7 +131,7 @@ LinkedIn</a></li>
               <p class="meta">Jul 2024 to present<br>New York, NY</p>
             </div>
             <ul>
-              <li>Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations.</li>
+              <li>Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations. It saves 213 hours a year.</li>
               <li>Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.</li>
               <li>Secured these apps with Entra ID single sign-on and JWT validation, and deployed the Health Dashboard as a Windows service behind nginx with TLS.</li>
             </ul>
@@ -196,19 +178,19 @@ LinkedIn</a></li>
           <h2>How I rebuilt the Health Dashboard</h2>
           <div class="job">
             <h3>The problem</h3>
-            <p>Global IT teams depended on an older dashboard to check a user’s account and devices. Lookups took about 3 seconds, and it had weekday outages.</p>
+            <p>Global IT teams depended on an older dashboard to check a user’s account and devices. I used it many times a day myself, so I felt every 3-second lookup and every weekday outage.</p>
           </div>
           <div class="job">
             <h3>The hard part</h3>
-            <p>Making it fast without losing anything. The new version had to keep the information people relied on and stay connected to a dozen other systems.</p>
+            <p>Making it fast without losing anything people relied on. I first tried getting user information from the Microsoft Graph API, but it was much slower than querying SQL.</p>
           </div>
           <div class="job">
             <h3>What I did</h3>
-            <p>I rebuilt it with React, TypeScript and FastAPI, and rewrote the old calls to other systems. I also trimmed the SQL queries so they return only the information the page needs.</p>
+            <p>I used SQL for those lookups instead and trimmed the queries to return only what the page needs. User data is cached every 12 hours, because its source only updates once a day. I also rewrote the old calls to the other systems, with a FastAPI backend and a React and TypeScript front end.</p>
           </div>
           <div class="job">
             <h3>The result</h3>
-            <p>Lookups now take about 0.3 seconds and the weekday outages are gone. The dashboard gets about 350 visits a day.</p>
+            <p>The weekday outages are gone, which made the biggest difference to the teams using it. Lookups take about 0.3 seconds, and the dashboard gets about 350 visits a day.</p>
           </div>
         </div>
       </section>
@@ -296,7 +278,7 @@ LinkedIn</a></li>
   </g>
   <text x="300" y="353" fill="#1a2419">Drive encryption</text>
 </svg>              <div>
-                <h3><a href="https://github.com/SlayAndPlay/secureTokenManager">macOS Secure Token Manager</a></h3>
+                <h3>macOS Secure Token Manager</h3>
                 <p>A script for enabling secure token, which makes hard drive encryption possible. Deployed to 500 Macs with Jamf.</p>
                 <p class="meta">Made with Bash</p>
               </div>
@@ -331,7 +313,7 @@ LinkedIn</a></li>
   </g>
 </svg>              <div>
                 <h3>LDAP/Google Apps Manager Wrapper</h3>
-                <p>Consolidates user and group data into a single view, saving time and mouse clicks.</p>
+                <p>Brings user and group data into a single view. It saved our US team of five about 5 minutes on each incident.</p>
                 <p class="meta">Made with Bash</p>
               </div>
             </article>

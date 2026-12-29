@@ -5,7 +5,7 @@ __pycache__/
 # Resume PDF: contains a phone number, so keep it out of the public repo
 *.pdf
 
-# Original headshots (the site uses portfolio_media/headshot.jpg)
+# Headshots (not used on the site)
 portfolio_media/FullSizeRender_*
 portfolio_media/IMG_*
 
