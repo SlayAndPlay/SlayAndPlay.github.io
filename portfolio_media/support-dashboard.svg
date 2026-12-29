@@ -1,21 +1,21 @@
 <svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="dashboard-title" font-family="Mona Sans, Segoe UI, system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
   <title id="dashboard-title">Diagram: a React and TypeScript app signs in through Entra ID to a FastAPI backend, which reads from a dozen enterprise systems over REST, ODBC and LDAP</title>
   <rect width="560" height="420" fill="#ffd0ae"/>
-  <g fill="none" stroke="#1a2768" stroke-width="3">
+  <g fill="none" stroke="#1f3b1d" stroke-width="3">
     <path d="M280 92V166"/>
     <path d="M280 236V292M112 292V264H448V292"/>
   </g>
   <rect x="100" y="28" width="360" height="66" rx="6" fill="#fff"/>
-  <text x="280" y="69" fill="#1a2768">React and TypeScript app</text>
-  <text x="296" y="138" fill="#1a2768" font-size="21" font-weight="500" text-anchor="start">Entra ID sign-in, JWT</text>
-  <rect x="100" y="166" width="360" height="72" rx="6" fill="#2b3fa3"/>
+  <text x="280" y="69" fill="#1f3b1d">React and TypeScript app</text>
+  <text x="296" y="138" fill="#1f3b1d" font-size="21" font-weight="500" text-anchor="start">Entra ID sign-in, JWT</text>
+  <rect x="100" y="166" width="360" height="72" rx="6" fill="#355e31"/>
   <text x="280" y="210" fill="#fff" font-size="25" font-weight="700">FastAPI backend</text>
   <g fill="#e8925f">
     <rect x="40" y="292" width="144" height="58" rx="6"/>
     <rect x="208" y="292" width="144" height="58" rx="6"/>
     <rect x="376" y="292" width="144" height="58" rx="6"/>
   </g>
-  <g fill="#161c3d">
+  <g fill="#1a2419">
     <text x="112" y="329">REST</text>
     <text x="280" y="329">ODBC</text>
     <text x="448" y="329">LDAP</text>

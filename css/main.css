@@ -1,12 +1,12 @@
-/* Cobalt sits with the navy jacket in the headshot, peach comes from the sunset photo. */
+/* Forest green leads, peach comes from the sunset photo. */
 :root {
-  --cobalt: #2b3fa3;
-  --cobalt-deep: #1a2768;
+  --forest: #355e31;
+  --forest-deep: #1f3b1d;
   --peach: #ffd0ae;
   --peach-deep: #e8925f;
-  --ink: #161c3d;
-  --muted: #535a7c;
-  --line: #d5d9ea;
+  --ink: #1a2419;
+  --muted: #566052;
+  --line: #d8dfd5;
   --gutter: max(5vw, 20px);
 }
 
@@ -106,7 +106,7 @@ img {
   padding: 0 1.4rem;
   border: 0;
   border-radius: 6px;
-  background: var(--cobalt);
+  background: var(--forest);
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -115,7 +115,7 @@ img {
 }
 
 .button:hover {
-  background: var(--cobalt-deep);
+  background: var(--forest-deep);
 }
 
 .button:disabled {
@@ -142,7 +142,7 @@ img {
 /* Hero */
 .hero {
   display: grid;
-  background: var(--cobalt);
+  background: var(--forest);
   color: #fff;
 }
 
@@ -250,7 +250,7 @@ img {
 }
 
 .bar-after {
-  background: var(--cobalt);
+  background: var(--forest);
 }
 
 .race:not([hidden]) {
@@ -279,7 +279,7 @@ img {
 
 .job-role {
   margin: 0.25rem 0 0.5rem;
-  color: var(--cobalt);
+  color: var(--forest);
   font-weight: 600;
 }
 
@@ -298,7 +298,7 @@ img {
 
 /* Projects */
 .projects {
-  background: var(--cobalt-deep);
+  background: var(--forest-deep);
   color: #fff;
 }
 
@@ -334,7 +334,7 @@ img {
 }
 
 .skills dt {
-  color: var(--cobalt);
+  color: var(--forest);
   font-weight: 600;
 }
 
@@ -394,7 +394,7 @@ img {
 /* Footer */
 .footer {
   padding-block: 2.5rem;
-  background: var(--cobalt);
+  background: var(--forest);
   color: #fff;
   font-size: 0.9375rem;
 }

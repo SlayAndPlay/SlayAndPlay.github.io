@@ -5,8 +5,8 @@
 
 body {
   margin: 0;
-  background: #e4e8f6;
-  color: #161c3d;
+  background: #e6ece3;
+  color: #1a2419;
   font: 400 10.5pt/1.45 "Mona Sans", "Segoe UI", system-ui, sans-serif;
 }
 
@@ -24,7 +24,7 @@ a {
 }
 
 :focus-visible {
-  outline: 3px solid #2b3fa3;
+  outline: 3px solid #355e31;
   outline-offset: 3px;
 }
 
@@ -44,7 +44,7 @@ a {
   padding: 0 1.2rem;
   border: 0;
   border-radius: 6px;
-  background: #2b3fa3;
+  background: #355e31;
   color: #fff;
   font: inherit;
   font-weight: 700;
@@ -63,7 +63,7 @@ a {
 }
 
 h1 {
-  color: #2b3fa3;
+  color: #355e31;
   font-size: 25pt;
   font-stretch: 125%;
   font-weight: 800;
@@ -81,7 +81,7 @@ address {
 
 h2 {
   margin: 1.2rem 0 0.5rem;
-  color: #2b3fa3;
+  color: #355e31;
   font-size: 13pt;
   font-stretch: 115%;
   font-weight: 700;
@@ -101,7 +101,7 @@ h3 {
 }
 
 .place {
-  color: #535a7c;
+  color: #566052;
 }
 
 ul {
