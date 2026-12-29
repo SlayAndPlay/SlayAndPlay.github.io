@@ -1,7 +1,7 @@
 {
   "name": "Christian Perez",
   "label": "Support Engineer",
-  "headline": "I build API integrations and automation for enterprise IT and AI tooling.",
+  "headline": "I build automation and internal tools that make IT systems faster and more reliable.",
   "image_path": "portfolio_media/headshot.jpg",
   "url": "https://perezfamily.dev",
   "contact": {
@@ -160,6 +160,13 @@
       "diagram": "portfolio_media/support-dashboard.svg"
     },
     {
+      "title": "Home Linux Lab",
+      "summary": "A lab I run at home to learn how Linux and Kubernetes systems are kept healthy. Ansible sets up and patches the servers, Prometheus monitors them, and PagerDuty alerts me when something critical breaks.",
+      "tools": "AlmaLinux, Ansible, Kubernetes, Prometheus, PagerDuty",
+      "url": "",
+      "diagram": "portfolio_media/home-lab.svg"
+    },
+    {
       "title": "macOS Secure Token Manager",
       "summary": "A script for enabling secure token, which makes hard drive encryption possible. Deployed to 500 Macs with Jamf.",
       "tools": "Bash",
@@ -179,7 +186,8 @@
     { "name": "Frameworks", "items": ["FastAPI", "React", "Node.js (Express)"] },
     { "name": "APIs and integrations", "items": ["REST", "ODBC", "LDAP", "MCP", "ServiceNow API", "Microsoft Graph", "Slack API"] },
     { "name": "Identity and access", "items": ["Entra ID", "Okta", "Active Directory", "LDAP"] },
-    { "name": "Platforms", "items": ["Linux (RHEL)", "Windows Server", "SQL Server", "nginx", "Citrix", "Google Workspace"] }
+    { "name": "Platforms", "items": ["Linux (RHEL)", "Windows Server", "SQL Server", "nginx", "Citrix", "Google Workspace"] },
+    { "name": "Home lab", "items": ["Kubernetes", "Ansible", "Prometheus", "PagerDuty"] }
   ],
   "certifications": [
     { "name": "Jamf 200", "detail": "Jamf Certified Technician", "date": "Aug 2023" },

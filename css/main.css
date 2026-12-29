@@ -483,18 +483,12 @@ img {
 }
 
 /* Two columns: an odd last project sits on its own row, picture beside text. */
-@media (min-width: 48rem) and (max-width: 71.99rem) {
+@media (min-width: 48rem) {
   .project:last-child:nth-child(odd):not(.project-plain) {
     display: grid;
     grid-column: 1 / -1;
     grid-template-columns: subgrid;
     align-items: center;
-  }
-}
-
-@media (min-width: 72rem) {
-  .project-grid {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

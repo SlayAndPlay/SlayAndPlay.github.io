@@ -1,0 +1,17 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="home-lab-title" font-family="Mona Sans, Segoe UI, system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+  <title id="home-lab-title">Diagram: Ansible sets up Linux servers and Kubernetes, Prometheus monitors them, and PagerDuty sends critical alerts</title>
+  <rect width="560" height="420" fill="#355e31"/>
+  <path d="M280 86V108M155 130V108H405V130M155 190V212H405V190M280 212V236M280 294V334" fill="none" stroke="#ffd0ae" stroke-width="3"/>
+  <rect x="120" y="28" width="320" height="58" rx="6" fill="#ffd0ae"/>
+  <rect x="40" y="130" width="230" height="60" rx="6" fill="#fff"/>
+  <rect x="290" y="130" width="230" height="60" rx="6" fill="#fff"/>
+  <rect x="120" y="236" width="320" height="58" rx="6" fill="#e8925f"/>
+  <rect x="120" y="334" width="320" height="58" rx="6" fill="#ffd0ae"/>
+  <g fill="#1a2419">
+    <text x="280" y="65">Ansible sets up</text>
+    <text x="155" y="168">Linux servers</text>
+    <text x="405" y="168">Kubernetes</text>
+    <text x="280" y="273">Prometheus monitors</text>
+    <text x="280" y="371">PagerDuty alerts</text>
+  </g>
+</svg>
