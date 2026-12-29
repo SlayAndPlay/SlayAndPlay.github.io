@@ -31,7 +31,7 @@
       "before_seconds": 2700,
       "after_label": "10 min",
       "after_seconds": 600,
-      "saved": "Saves about 440 hours a year across three regions"
+      "saved": "Saves about 640 hours a year across three regions"
     },
     {
       "title": "Updating hardware inventory",
@@ -46,7 +46,7 @@
     {
       "company": "Millennium Management",
       "portfolio_highlights": [
-        "Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations. It saves about 440 hours a year across three regions.",
+        "Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations. It saves about 640 hours a year across three regions.",
         "Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.",
         "Secured these apps with Entra ID single sign-on and JWT validation, and deployed the Health Dashboard as a Windows service behind nginx with TLS."
       ],
@@ -56,7 +56,7 @@
       "start_date": "Jul 2024",
       "end_date": "Present",
       "highlights": [
-        "Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving about 440 hours a year across three regions.",
+        "Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving about 640 hours a year across three regions.",
         "Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.",
         "Rebuilt the Health Dashboard as a React and TypeScript app with a FastAPI backend that pulls from a dozen enterprise systems over REST, ODBC, and LDAP, adding Microsoft Defender compliance, Unix groups, admin account status, and one-click user contact.",
         "Cut dashboard lookups from about 3 seconds to 300 ms, saving about 65 hours a year, and ended weekday outages that added up to more than 60 hours of downtime a year.",
