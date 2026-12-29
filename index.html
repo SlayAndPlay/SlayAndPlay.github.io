@@ -149,11 +149,9 @@ LinkedIn</a></li>
               <p class="meta">Jul 2024 to present<br>New York, NY</p>
             </div>
             <ul>
-              <li>Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving 213 hours a year.</li>
+              <li>Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations.</li>
               <li>Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.</li>
-              <li>Rebuilt the Health Dashboard as a React and TypeScript app with a FastAPI backend that pulls from a dozen enterprise systems over REST, ODBC, and LDAP, adding Microsoft Defender compliance, Unix groups, admin account status, and one-click user contact.</li>
-              <li>Cut dashboard lookups from about 3 seconds to 300 ms and ended weekday outages.</li>
-              <li>Secured these apps with Entra ID single sign-on and JWT validation, and deployed the dashboard as a Windows service behind nginx with TLS.</li>
+              <li>Secured these apps with Entra ID single sign-on and JWT validation, and deployed the Health Dashboard as a Windows service behind nginx with TLS.</li>
             </ul>
           </article>
           <article class="job">
@@ -181,39 +179,37 @@ LinkedIn</a></li>
               <li>Handled Active Directory and Windows Server tickets covering user permissions, group management, Group Policy, and file server setup.</li>
             </ul>
           </article>
-          <article class="job">
-            <div class="job-title">
-              <h3><a href="https://aws.amazon.com/">Amazon Web Services</a></h3>
-              <p class="job-role">Technical Support Associate</p>
-              <p class="meta">Dec 2021 to Oct 2022<br>Seattle, WA</p>
+          <div class="job">
+            <h3>Earlier roles</h3>
+            <div>
+              <p class="earlier"><span><strong>Technical Support Associate</strong>, Amazon Web Services</span> <span class="meta">Dec 2021 to Oct 2022</span></p>
+              <p class="earlier"><span><strong>Geek Squad Agent</strong>, Best Buy</span> <span class="meta">Oct 2020 to Dec 2021</span></p>
+              <p class="earlier"><span><strong>IT Manager</strong>, Chiseled Health and Fitness</span> <span class="meta">Nov 2018 to Mar 2020</span></p>
+              <p>More detail is on the <a href="resume.html">resume</a>.</p>
             </div>
-            <ul>
-              <li>Administered Windows Server AD, DFS, Print Services, and SCCM.</li>
-              <li>Automated deployment of a hot fix for an issue with the communications platform on Windows using batch scripts.</li>
-              <li>Fixed a name-conflict bug in the internal support request form.</li>
-            </ul>
-          </article>
-          <article class="job">
-            <div class="job-title">
-              <h3><a href="https://www.bestbuy.com/">Best Buy</a></h3>
-              <p class="job-role">Geek Squad Agent</p>
-              <p class="meta">Oct 2020 to Dec 2021<br>Bridgewater, NJ</p>
-            </div>
-            <ul>
-              <li>Performed a variety of fulfillment duties for clients at their corporate sites, including delivery, installation, networking, and MDM management (Azure AD, Intune, Jamf).</li>
-              <li>Met with clients by phone and in person to explain diagnostic findings and recommend ways to protect their devices.</li>
-            </ul>
-          </article>
-          <article class="job">
-            <div class="job-title">
-              <h3>Chiseled Health and Fitness</h3>
-              <p class="job-role">IT Manager</p>
-              <p class="meta">Nov 2018 to Mar 2020<br>Plainfield, NJ</p>
-            </div>
-            <ul>
-              <li>Managed onboarding and group assignments within Active Directory.</li>
-            </ul>
-          </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="band case-study" id="case-study">
+        <div class="wrap">
+          <h2>How I rebuilt the Health Dashboard</h2>
+          <div class="job">
+            <h3>The problem</h3>
+            <p>Global IT teams depended on an older dashboard to check a user’s account and devices. Lookups took about 3 seconds, and it had weekday outages.</p>
+          </div>
+          <div class="job">
+            <h3>The hard part</h3>
+            <p>Making it fast without losing anything. The new version had to keep the information people relied on and stay connected to a dozen other systems.</p>
+          </div>
+          <div class="job">
+            <h3>What I did</h3>
+            <p>I rebuilt it with React, TypeScript and FastAPI, and rewrote the old calls to other systems. I also trimmed the SQL queries so they return only the information the page needs.</p>
+          </div>
+          <div class="job">
+            <h3>The result</h3>
+            <p>Lookups now take about 0.3 seconds and the weekday outages are gone. The dashboard gets about 350 visits a day.</p>
+          </div>
         </div>
       </section>
 
@@ -247,16 +243,39 @@ LinkedIn</a></li>
   </g>
 </svg>              <div>
                 <h3>Health Dashboard</h3>
-                <p>A full-stack rebuild of a support tool at Millennium Management. It brings Microsoft Defender compliance, Unix groups and admin account status into one view, with one-click user contact, and it ended weekday outages.</p>
+                <p>Global IT teams at Millennium Management use it about 350 times a day. It shows Microsoft Defender compliance, Unix groups and admin account status in one view, with one-click user contact.</p>
+                <p><a href="#case-study">Read how I built it</a></p>
                 <p class="meta">Made with React, TypeScript, FastAPI, Entra ID, nginx</p>
               </div>
             </article>
             <article class="project">
-              <img src="portfolio_media/secure1.png" alt="Illustration of a Mac screen with an Apple logo shaped like a padlock" width="515" height="326" loading="lazy">
-              <div>
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="secure-token-title" font-family="Mona Sans, Segoe UI, system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+  <title id="secure-token-title">Diagram: enable, disable or check a Mac user's secure token, which drive encryption depends on</title>
+  <rect width="560" height="420" fill="#fff"/>
+  <path d="M112 100V136H448V100M280 100V172M280 244V306" fill="none" stroke="#1f3b1d" stroke-width="3"/>
+  <g fill="#e8925f">
+    <rect x="40" y="36" width="144" height="66" rx="6"/>
+    <rect x="208" y="36" width="144" height="66" rx="6"/>
+    <rect x="376" y="36" width="144" height="66" rx="6"/>
+  </g>
+  <g fill="#1a2419">
+    <text x="112" y="77">Enable</text>
+    <text x="280" y="77">Disable</text>
+    <text x="448" y="77">Check</text>
+  </g>
+  <rect x="100" y="172" width="360" height="74" rx="6" fill="#355e31"/>
+  <text x="280" y="217" fill="#fff" font-size="25" font-weight="700">User’s secure token</text>
+  <text x="296" y="283" fill="#1f3b1d" font-size="21" font-weight="500" text-anchor="start">Required for</text>
+  <rect x="100" y="306" width="360" height="78" rx="6" fill="#ffd0ae"/>
+  <g transform="translate(150 325)" fill="none" stroke="#1f3b1d" stroke-width="4">
+    <rect x="0" y="17" width="32" height="24" rx="4" fill="#1f3b1d"/>
+    <path d="M6 17V10a10 10 0 0 1 20 0V17"/>
+  </g>
+  <text x="300" y="353" fill="#1a2419">Drive encryption</text>
+</svg>              <div>
                 <h3><a href="https://github.com/SlayAndPlay/secureTokenManager">macOS Secure Token Manager</a></h3>
-                <p>An app for enabling secure token, which makes hard drive encryption possible. Deployed to over 1,000 devices.</p>
-                <p class="meta">Made with Bash, Python</p>
+                <p>A script for enabling secure token, which makes hard drive encryption possible. Deployed to 500 Macs with Jamf.</p>
+                <p class="meta">Made with Bash</p>
               </div>
             </article>
             <article class="project">
@@ -337,38 +356,11 @@ LinkedIn</a></li>
               <h2>Education</h2>
               <h3><a href="https://rutgers.edu">Rutgers University</a></h3>
               <p>BS, Management Information Systems<br><span class="meta">Sep 2016 to May 2018</span></p>
-              <p>GPA 3.72, 3.90 in major</p>
-              <ul>
-                <li>President’s List 2018</li>
-                <li>Dean’s List 2017</li>
-                <li>Top 10% of the class</li>
-              </ul>
-            </section>
-            <section>
-              <h2>Volunteering</h2>
-              <h3>ESL Teacher</h3>
-              <p><a href="https://www.plainfieldlibrary.info/">Union County Library System</a><br><span class="meta">2013 to 2014</span></p>
-              <p>Taught English as a second language to adults and children. Graded homework and provided feedback.</p>
             </section>
           </div>
         </div>
       </section>
 
-      <section class="band travel">
-        <div class="wrap">
-          <h2>Away from work, I travel</h2>
-          <div class="photos">
-            <figure>
-              <img src="portfolio_media/travel1.jpg" alt="" width="1170" height="850" loading="lazy">
-              <figcaption>Enjoying the view in the Caribbean</figcaption>
-            </figure>
-            <figure>
-              <img src="portfolio_media/travel2.png" alt="" width="1170" height="1536" loading="lazy">
-              <figcaption>Taking a boat ride in the Atlantic</figcaption>
-            </figure>
-          </div>
-        </div>
-      </section>
     </main>
 
     <footer class="band footer">

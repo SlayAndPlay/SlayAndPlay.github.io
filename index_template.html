@@ -78,7 +78,7 @@
       <section class="band" id="experience">
         <div class="wrap">
           <h2>Experience</h2>
-          {% for job in work_experience %}
+          {% for job in work_experience if not job.earlier %}
           <article class="job">
             <div class="job-title">
               <h3>{% if job.url %}<a href="{{ job.url }}">{{ job.company }}</a>{% else %}{{ job.company }}{% endif %}</h3>
@@ -86,11 +86,37 @@
               <p class="meta">{{ job.start_date }} to {{ job.end_date | replace("Present", "present") }}<br>{{ job.location }}</p>
             </div>
             <ul>
-              {% for highlight in job.highlights %}
+              {% for highlight in job.portfolio_highlights or job.highlights %}
               <li>{{ highlight }}</li>
               {% endfor %}
             </ul>
           </article>
+          {% endfor %}
+          {% set earlier_jobs = work_experience | selectattr("earlier") | list %}
+          {% if earlier_jobs %}
+          <div class="job">
+            <h3>Earlier roles</h3>
+            <div>
+              {% for job in earlier_jobs %}
+              <p class="earlier"><span><strong>{{ job.position }}</strong>, {{ job.company }}</span> <span class="meta">{{ job.start_date }} to {{ job.end_date }}</span></p>
+              {% endfor %}
+              <p>More detail is on the <a href="resume.html">resume</a>.</p>
+            </div>
+          </div>
+          {% endif %}
+        </div>
+      </section>
+      {% endif %}
+
+      {% if case_study %}
+      <section class="band case-study" id="case-study">
+        <div class="wrap">
+          <h2>{{ case_study.heading }}</h2>
+          {% for part in case_study.parts %}
+          <div class="job">
+            <h3>{{ part.title }}</h3>
+            <p>{{ part.text }}</p>
+          </div>
           {% endfor %}
         </div>
       </section>
@@ -111,6 +137,9 @@
               <div>
                 <h3>{% if project.url %}<a href="{{ project.url }}">{{ project.title }}</a>{% else %}{{ project.title }}{% endif %}</h3>
                 <p>{{ project.summary }}</p>
+                {% if project.case_study %}
+                <p><a href="#case-study">Read how I built it</a></p>
+                {% endif %}
                 <p class="meta">Made with {{ project.tools }}</p>
               </div>
             </article>
@@ -145,20 +174,6 @@
               {% for edu in education %}
               <h3><a href="{{ edu.url }}">{{ edu.institution }}</a></h3>
               <p>{{ edu.degree }}<br><span class="meta">{{ edu.start_date }} to {{ edu.end_date }}</span></p>
-              <p>GPA {{ edu.gpa }}{% if edu.gpa_major %}, {{ edu.gpa_major }} in major{% endif %}</p>
-              <ul>
-                {% for honor in edu.honors %}
-                <li>{{ honor }}</li>
-                {% endfor %}
-              </ul>
-              {% endfor %}
-            </section>
-            <section>
-              <h2>Volunteering</h2>
-              {% for vol in volunteer_experience %}
-              <h3>{{ vol.position }}</h3>
-              <p><a href="{{ vol.url }}">{{ vol.organization }}</a><br><span class="meta">{{ vol.start_date }} to {{ vol.end_date }}</span></p>
-              <p>{{ vol.summary }}</p>
               {% endfor %}
             </section>
           </div>

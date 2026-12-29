@@ -1,0 +1,24 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="secure-token-title" font-family="Mona Sans, Segoe UI, system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+  <title id="secure-token-title">Diagram: enable, disable or check a Mac user's secure token, which drive encryption depends on</title>
+  <rect width="560" height="420" fill="#fff"/>
+  <path d="M112 100V136H448V100M280 100V172M280 244V306" fill="none" stroke="#1f3b1d" stroke-width="3"/>
+  <g fill="#e8925f">
+    <rect x="40" y="36" width="144" height="66" rx="6"/>
+    <rect x="208" y="36" width="144" height="66" rx="6"/>
+    <rect x="376" y="36" width="144" height="66" rx="6"/>
+  </g>
+  <g fill="#1a2419">
+    <text x="112" y="77">Enable</text>
+    <text x="280" y="77">Disable</text>
+    <text x="448" y="77">Check</text>
+  </g>
+  <rect x="100" y="172" width="360" height="74" rx="6" fill="#355e31"/>
+  <text x="280" y="217" fill="#fff" font-size="25" font-weight="700">User’s secure token</text>
+  <text x="296" y="283" fill="#1f3b1d" font-size="21" font-weight="500" text-anchor="start">Required for</text>
+  <rect x="100" y="306" width="360" height="78" rx="6" fill="#ffd0ae"/>
+  <g transform="translate(150 325)" fill="none" stroke="#1f3b1d" stroke-width="4">
+    <rect x="0" y="17" width="32" height="24" rx="4" fill="#1f3b1d"/>
+    <path d="M6 17V10a10 10 0 0 1 20 0V17"/>
+  </g>
+  <text x="300" y="353" fill="#1a2419">Drive encryption</text>
+</svg>

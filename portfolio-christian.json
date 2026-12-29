@@ -45,6 +45,11 @@
   "work_experience": [
     {
       "company": "Millennium Management",
+      "portfolio_highlights": [
+        "Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations.",
+        "Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.",
+        "Secured these apps with Entra ID single sign-on and JWT validation, and deployed the Health Dashboard as a Windows service behind nginx with TLS."
+      ],
       "position": "Support Engineer",
       "location": "New York, NY",
       "url": "https://www.mlp.com/",
@@ -54,7 +59,7 @@
         "Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving 213 hours a year.",
         "Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.",
         "Rebuilt the Health Dashboard as a React and TypeScript app with a FastAPI backend that pulls from a dozen enterprise systems over REST, ODBC, and LDAP, adding Microsoft Defender compliance, Unix groups, admin account status, and one-click user contact.",
-        "Cut dashboard lookups from about 3 seconds to 300 ms and ended weekday outages.",
+        "Cut dashboard lookups from about 3 seconds to 300 ms and ended the old dashboard’s weekday outages.",
         "Secured these apps with Entra ID single sign-on and JWT validation, and deployed the dashboard as a Windows service behind nginx with TLS."
       ]
     },
@@ -87,6 +92,7 @@
     },
     {
       "company": "Amazon Web Services",
+      "earlier": true,
       "position": "Technical Support Associate",
       "location": "Seattle, WA",
       "url": "https://aws.amazon.com/",
@@ -100,6 +106,7 @@
     },
     {
       "company": "Best Buy",
+      "earlier": true,
       "position": "Geek Squad Agent",
       "location": "Bridgewater, NJ",
       "url": "https://www.bestbuy.com/",
@@ -112,6 +119,7 @@
     },
     {
       "company": "Chiseled Health and Fitness",
+      "earlier": true,
       "position": "IT Manager",
       "location": "Plainfield, NJ",
       "url": "",
@@ -120,26 +128,43 @@
       "highlights": ["Managed onboarding and group assignments within Active Directory."]
     }
   ],
+  "case_study": {
+    "heading": "How I rebuilt the Health Dashboard",
+    "parts": [
+      {
+        "title": "The problem",
+        "text": "Global IT teams depended on an older dashboard to check a user’s account and devices. Lookups took about 3 seconds, and it had weekday outages."
+      },
+      {
+        "title": "The hard part",
+        "text": "Making it fast without losing anything. The new version had to keep the information people relied on and stay connected to a dozen other systems."
+      },
+      {
+        "title": "What I did",
+        "text": "I rebuilt it with React, TypeScript and FastAPI, and rewrote the old calls to other systems. I also trimmed the SQL queries so they return only the information the page needs."
+      },
+      {
+        "title": "The result",
+        "text": "Lookups now take about 0.3 seconds and the weekday outages are gone. The dashboard gets about 350 visits a day."
+      }
+    ]
+  },
   "projects": [
     {
       "title": "Health Dashboard",
-      "summary": "A full-stack rebuild of a support tool at Millennium Management. It brings Microsoft Defender compliance, Unix groups and admin account status into one view, with one-click user contact, and it ended weekday outages.",
+      "summary": "Global IT teams at Millennium Management use it about 350 times a day. It shows Microsoft Defender compliance, Unix groups and admin account status in one view, with one-click user contact.",
       "tools": "React, TypeScript, FastAPI, Entra ID, nginx",
       "url": "",
       "work_project": true,
+      "case_study": true,
       "diagram": "portfolio_media/support-dashboard.svg"
     },
     {
       "title": "macOS Secure Token Manager",
-      "summary": "An app for enabling secure token, which makes hard drive encryption possible. Deployed to over 1,000 devices.",
-      "tools": "Bash, Python",
+      "summary": "A script for enabling secure token, which makes hard drive encryption possible. Deployed to 500 Macs with Jamf.",
+      "tools": "Bash",
       "url": "https://github.com/SlayAndPlay/secureTokenManager",
-      "image": {
-        "img_path": "portfolio_media/secure1.png",
-        "alt": "Illustration of a Mac screen with an Apple logo shaped like a padlock",
-        "width": 515,
-        "height": 326
-      }
+      "diagram": "portfolio_media/secure-token.svg"
     },
     {
       "title": "LDAP/Google Apps Manager Wrapper",
@@ -168,26 +193,7 @@
       "degree": "BS, Management Information Systems",
       "start_date": "Sep 2016",
       "end_date": "May 2018",
-      "gpa": "3.72",
-      "gpa_major": "3.90",
-      "honors": ["President’s List 2018", "Dean’s List 2017", "Top 10% of the class"]
+      "gpa": "3.72"
     }
-  ],
-  "volunteer_experience": [
-    {
-      "organization": "Union County Library System",
-      "position": "ESL Teacher",
-      "url": "https://www.plainfieldlibrary.info/",
-      "start_date": "2013",
-      "end_date": "2014",
-      "summary": "Taught English as a second language to adults and children. Graded homework and provided feedback."
-    }
-  ],
-  "interests": {
-    "heading": "Away from work, I travel",
-    "images": [
-      { "img_path": "portfolio_media/travel1.jpg", "caption": "Enjoying the view in the Caribbean", "width": 1170, "height": 850 },
-      { "img_path": "portfolio_media/travel2.png", "caption": "Taking a boat ride in the Atlantic", "width": 1170, "height": 1536 }
-    ]
-  }
+  ]
 }

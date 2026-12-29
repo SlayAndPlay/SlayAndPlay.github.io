@@ -48,6 +48,19 @@
       ]
     }
   ],
+  "case_study": {
+    "heading": "How I built Project One",
+    "parts": [
+      {
+        "title": "The problem",
+        "text": "What was wrong before."
+      },
+      {
+        "title": "The result",
+        "text": "What changed."
+      }
+    ]
+  },
   "projects": [
     {
       "title": "Project One",
@@ -85,21 +98,7 @@
       "degree": "BS, Your Major",
       "start_date": "Sep 2016",
       "end_date": "May 2020",
-      "gpa": "4.0",
-      "gpa_major": "",
-      "honors": [
-        "Dean’s List"
-      ]
-    }
-  ],
-  "volunteer_experience": [
-    {
-      "organization": "Organization",
-      "position": "Volunteer",
-      "url": "https://sample.com",
-      "start_date": "2020",
-      "end_date": "2021",
-      "summary": "What you did."
+      "gpa": "4.0"
     }
   ],
   "interests": {

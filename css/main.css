@@ -297,6 +297,24 @@ img {
   color: var(--peach-deep);
 }
 
+.case-study {
+  padding-top: 0;
+}
+
+.case-study p {
+  max-width: 44rem;
+  font-size: 1.1875rem;
+}
+
+.earlier {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1.5rem;
+  max-width: 44rem;
+  margin-bottom: 0.7rem;
+}
+
 /* Projects */
 .projects {
   background: var(--forest-deep);
@@ -362,15 +380,6 @@ img {
 
 .background p + h3 {
   margin-top: 1.25rem;
-}
-
-.background p + p,
-.background ul {
-  margin-top: 0.75rem;
-}
-
-.background ul {
-  padding-left: 1.1rem;
 }
 
 /* Travel */
@@ -461,7 +470,7 @@ img {
   }
 
   .background {
-    grid-template-columns: repeat(3, minmax(0, 1fr));
+    grid-template-columns: repeat(2, minmax(0, 1fr));
   }
 
   .photos {
