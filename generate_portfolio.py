@@ -18,7 +18,12 @@ if "social_links" in data:
                 link["svg_data"] = svg_file.read()
 
 # Set up Jinja environment
-env = Environment(loader=FileSystemLoader("."), autoescape=True)
+env = Environment(
+    loader=FileSystemLoader("."),
+    autoescape=True,
+    trim_blocks=True,
+    lstrip_blocks=True,
+)
 index_template = env.get_template("index_template.html")
 resume_template = env.get_template("resume_template.html")
 

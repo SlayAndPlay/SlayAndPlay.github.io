@@ -1,109 +1,144 @@
 @page {
   size: letter;
-  margin: 0in;
+  margin: 0.55in 0.6in;
 }
 
-html {
-  font-size: 11pt;
+body {
+  margin: 0;
+  background: #e4e8f6;
+  color: #161c3d;
+  font: 400 10.5pt/1.45 "Mona Sans", "Segoe UI", system-ui, sans-serif;
 }
 
-a[href]::after {
-  content: "";
+h1,
+h2,
+h3,
+p,
+ul {
+  margin: 0;
 }
 
-section {
-  page-break-inside: avoid;
+a {
+  color: inherit;
+  text-underline-offset: 0.15em;
 }
 
-header {
-  padding: 0.5in;
+:focus-visible {
+  outline: 3px solid #2b3fa3;
+  outline-offset: 3px;
 }
 
-header {
-  padding-bottom: 0.5rem;
+.toolbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 1rem;
+  max-width: 8.5in;
+  margin: 0 auto;
+  padding: 1rem;
+  font-size: 1rem;
 }
 
-.header-info {
-  margin-top: 0;
+.toolbar button {
+  min-height: 44px;
+  padding: 0 1.2rem;
+  border: 0;
+  border-radius: 6px;
+  background: #2b3fa3;
+  color: #fff;
+  font: inherit;
+  font-weight: 700;
+  cursor: pointer;
 }
 
-main,
-aside,
-footer {
-  padding: 2rem;
-}
-
-main {
-  padding-left: 0.5in;
-  padding-bottom: 0.5in;
-}
-
-aside {
-  padding-right: 0.5in;
-  padding-bottom: 0.5in;
-}
-
-.page-header,
-.page-footer {
+.sheet {
+  max-width: 8.5in;
+  margin: 0 auto 3rem;
+  padding: clamp(1.25rem, 6vw, 0.6in);
   background: #fff;
 }
 
-.flex-responsive {
+.sheet header {
+  margin-bottom: 1rem;
+}
+
+h1 {
+  color: #2b3fa3;
+  font-size: 25pt;
+  font-stretch: 125%;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+
+address {
   display: flex;
-  flex-direction: column;
-  align-items: center;
-  text-align: center;
+  flex-wrap: wrap;
+  gap: 0 1.25rem;
+  margin-top: 0.4rem;
+  font-style: normal;
 }
 
-aside {
-  border-top: none;
-  border-left: 1px solid #ccc;
+h2 {
+  margin: 1.2rem 0 0.5rem;
+  color: #2b3fa3;
+  font-size: 13pt;
+  font-stretch: 115%;
+  font-weight: 700;
+  break-after: avoid;
 }
 
-aside h1 {
-  font-size: 1.4rem;
+h3 {
+  font-size: 11pt;
+  font-weight: 700;
 }
 
-aside h2 {
-  font-size: 1.1rem;
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0 1rem;
 }
 
-aside h3 {
-  font-size: 1rem;
+.place {
+  color: #535a7c;
 }
 
-aside h4 {
-  font-size: 1rem;
+ul {
+  margin-top: 0.2rem;
+  padding-left: 1.1rem;
 }
 
-aside h5 {
-  font-size: 1rem;
+article {
+  break-inside: avoid;
 }
 
-aside h6 {
-  font-size: 1rem;
+article + article {
+  margin-top: 0.8rem;
 }
 
-.page-content .container {
-  grid-template-columns: 2fr 1fr;
+section {
+  break-inside: avoid;
 }
 
-.header-top {
-  gap: 2rem;
-}
+@media print {
+  body {
+    background: #fff;
+    font-size: 9.5pt;
+    line-height: 1.38;
+  }
 
-.page-header ul {
-  margin: 0.5rem 0;
-}
+  .toolbar {
+    display: none;
+  }
 
-.inline-list {
-  flex-direction: row;
-  justify-content: center;
-  gap: var(--spacing-inline);
-}
+  .sheet {
+    max-width: none;
+    margin: 0;
+    padding: 0;
+  }
 
-.inline-list li:not(:last-child)::after {
-  content: "|";
-  margin-left: var(--spacing-inline);
-  color: #ccc;
+  a {
+    text-decoration: none;
+  }
 }

@@ -3,237 +3,158 @@
   <head>
     <meta charset="utf-8">
     <meta name="viewport" content="width=device-width, initial-scale=1">
-
-    <!-- Site Info -->
-    <title>Christian Perez - Resume</title>
-    <meta name="description" content="Christian Perez - Experienced IT professional. Skilled in many areas of troubleshooting, scripting, software development, systems administration and management of assets across many technologies.">
+    <title>Christian Perez, resume</title>
+    <meta name="description" content="Engineer who builds API integrations and automation for enterprise IT and AI tooling. Recent work includes a FastAPI service that pulls from a dozen systems behind Entra ID SSO, and a start-of-day pipeline that feeds ServiceNow and an MCP-based AI agent.">
     <meta name="author" content="Christian Perez">
-
-    <!-- Open Graph Tags: The title of the page for social media sharing. It can match the title tag or be more descriptive. -->
-    <meta property="og:title" content="Christian Perez">
-
-    <!-- Open Graph Tags: Typically set to "website" for static sites or "article" for content-heavy pages. -->
+    <meta property="og:title" content="Christian Perez, resume">
+    <meta property="og:description" content="I build API integrations and automation for enterprise IT and AI tooling.">
     <meta property="og:type" content="website">
+    <meta property="og:url" content="https://perezfamily.dev/resume.html">
+    <meta property="og:image" content="https://perezfamily.dev/portfolio_media/headshot.jpg">
+    <meta property="og:image:alt" content="Portrait of Christian Perez">
+    <meta name="theme-color" content="#2b3fa3">
 
-    <!-- Open Graph Tags: The URL of the page, used to ensure link previews resolve to the correct page. -->
-    <meta property="og:url" content="/resume.html">
-
-    <!-- Open Graph Tags: URL of an image that represents the page. Useful for link previews. -->
-    <meta property="og:image" content="/portfolio_media/profile.jpg">
-
-    <!-- Open Graph Tags: Provides an alternative text for the image to improve accessibility. -->
-    <meta property="og:image:alt" content="Christian Perez Profile Image">
-
-    <!-- Preconnect for Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
+    <link rel="stylesheet" href="css/modern_normalize.css">
 
-    <!-- Custom Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Nunito:ital,wght@0,200..1000;1,200..1000&display=swap"
-          rel="stylesheet">
-
-    <!-- Stylesheet -->
-    <link rel="stylesheet" href="css/modern_normalize.css" />
-    <link rel="stylesheet" href="css/html5bp.css">
-    <link rel="stylesheet" href="css/main.css">
-    <link rel="stylesheet" href="css/resume.css">
-
-    <!-- Set a theme color that matches your website's primary color -->
-    <meta name="theme-color" content="#fafafa">
-
-    <!-- Favicon for all browsers -->
     <link rel="icon" href="/favicon.ico" sizes="any">
     <link rel="icon" href="/icon.svg" type="image/svg+xml">
-
-    <!-- Apple touch icon for iOS devices -->
     <link rel="apple-touch-icon" sizes="180x180" href="/icon.png">
-
-    <!-- Web app manifest for Progressive Web Apps -->
-    <link rel="manifest" href="/site.webmanifest">
-
-    <!-- Content Security Policy: Uncomment to enhance security by restricting where content can be loaded from (useful for preventing certain attacks like XSS). Update if adding external sources (e.g., Google Fonts, Bootstrap CDN, analytics, etc). -->
-    <!-- <meta http-equiv="Content-Security-Policy" content=" default-src 'self'; script-src 'self' code.jquery.com; style-src 'self' fonts.googleapis.com; font-src fonts.gstatic.com; img-src 'self' images.examplecdn.com; "> -->
+    <link rel="manifest" href="/site.webmanifest">    <link rel="stylesheet" href="css/resume.css">
   </head>
-
   <body>
-    <header class="page-header">
-      <div class="container">
-        <div class="header-top flex-responsive">
-          <div class="header-info">
-            <h1>Christian Perez</h1>
-            
-              <address>
-                <ul class="inline-list flex-responsive">
-                  
-                    <li>
-                      <a href="mailto:christian@perezfamily.dev">christian@perezfamily.dev</a>
-                    </li>
-                  
-                  
-                  <li>New York Metropolitan Area</li>
-                </ul>
-              </address>
-            
-            <p class="header-summary">Experienced IT professional. Skilled in many areas of troubleshooting, scripting, software development, systems administration and management of assets across many technologies.</p>
-          </div>
+    <nav class="toolbar" aria-label="Resume">
+      <a href="index.html">Back to portfolio</a>
+      <button type="button" id="print" hidden>Print or save as PDF</button>
+    </nav>
+    <main class="sheet">
+      <header>
+        <h1>Christian Perez</h1>
+        <address>
+          <span>New York Metropolitan Area</span>
+          <a href="mailto:christian@perezfamily.dev">christian@perezfamily.dev</a>
+          <a href="https://github.com/SlayAndPlay">github.com/SlayAndPlay</a>
+          <a href="https://www.linkedin.com/in/chrisperez908">linkedin.com/in/chrisperez908</a>
+        </address>
+      </header>
+      <p>Engineer who builds API integrations and automation for enterprise IT and AI tooling. Recent work includes a FastAPI service that pulls from a dozen systems behind Entra ID SSO, and a start-of-day pipeline that feeds ServiceNow and an MCP-based AI agent.</p>
+
+      <h2>Work experience</h2>
+      <article>
+        <div class="row">
+          <h3>Support Engineer, Millennium Management</h3>
+          <span>Jul 2024 – Present</span>
         </div>
-      </div>
-    </header>
+        <p class="place">New York, NY</p>
+        <ul>
+          <li>Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving 213 hours a year.</li>
+          <li>Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.</li>
+          <li>Rebuilt an IT support dashboard as a React and TypeScript app with a FastAPI backend that pulls from a dozen enterprise systems over REST, ODBC, and LDAP, adding Microsoft Defender compliance, Unix groups, admin account status, and one-click user contact.</li>
+          <li>Cut dashboard lookups from about 3 seconds to 300 ms and ended weekday outages.</li>
+          <li>Secured these apps with Entra ID single sign-on and JWT validation, and deployed the dashboard as a Windows service behind nginx with TLS.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row">
+          <h3>IT Operations Engineer, Hudson River Trading</h3>
+          <span>Aug 2023 – Mar 2024</span>
+        </div>
+        <p class="place">New York, NY</p>
+        <ul>
+          <li>Developed a CLI tool that put our admin platforms’ APIs behind a single entry point, so common tasks no longer meant navigating separate sites and teammates could build it into their own tools.</li>
+          <li>Built Slack workflows that updated our hardware inventory spreadsheet through the CMDB API, letting the team log changes with an emoji reaction instead of by hand and cutting a 1-hour weekly task to under 5 minutes.</li>
+          <li>Administered Google Workspace, Jira, Active Directory, Zoom, Okta, and OpenStack.</li>
+          <li>Owned user account and hardware onboarding process for US region.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row">
+          <h3>IT Field Support Engineer, Infor Global Solutions</h3>
+          <span>Oct 2022 – Aug 2023</span>
+        </div>
+        <p class="place">New York, NY</p>
+        <ul>
+          <li>Wrote Python and Bash apps to solve business issues across macOS devices.</li>
+          <li>Compiled packages and deployed them with the necessary configuration files and scripts for installing them across all the devices in our organization.</li>
+          <li>Handled Active Directory and Windows Server tickets covering user permissions, group management, Group Policy, and file server setup.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row">
+          <h3>Technical Support Associate, Amazon Web Services</h3>
+          <span>Dec 2021 – Oct 2022</span>
+        </div>
+        <p class="place">Seattle, WA</p>
+        <ul>
+          <li>Administered Windows Server AD, DFS, Print Services, and SCCM.</li>
+          <li>Automated deployment of a hot fix for an issue with the communications platform on Windows using batch scripts.</li>
+          <li>Fixed a name-conflict bug in the internal support request form.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row">
+          <h3>Geek Squad Agent, Best Buy</h3>
+          <span>Oct 2020 – Dec 2021</span>
+        </div>
+        <p class="place">Bridgewater, NJ</p>
+        <ul>
+          <li>Performed a variety of fulfillment duties for clients at their corporate sites, including delivery, installation, networking, and MDM management (Azure AD, Intune, Jamf).</li>
+          <li>Met with clients by phone and in person to explain diagnostic findings and recommend ways to protect their devices.</li>
+        </ul>
+      </article>
+      <article>
+        <div class="row">
+          <h3>IT Manager, Chiseled Health and Fitness</h3>
+          <span>Nov 2018 – Mar 2020</span>
+        </div>
+        <p class="place">Plainfield, NJ</p>
+        <ul>
+          <li>Managed onboarding and group assignments within Active Directory.</li>
+        </ul>
+      </article>
 
-    <div class="page-content">
-      <div class="container">
-        <main>
-          
-            <section>
-              <h2 class="section-heading">Work Experience</h2>
-              
-                <section>
-                  <h3>
-                    
-                      Support Engineer at <a href="https://www.mlp.com/">MIllennium Management LLC</a>
-                    
-                  </h3>
-                  
-                    <p class="section-label">2024 - Present</p>
-                  
-                  <p>Resolving technical issues for the firm and its clients. Working with a team of engineers to provide support for all aspects of the firm&#39;s technology stack.</p>
-                  
-                    <ul>
-                      <li>Windows, Linux, user accounts, mobile, and trading environments troubelshooting.</li><li>Citrix remote virtual machine monitoring and troubleshooting</li><li>Wrote scripts in Powershell to automate AD group membership audit reports.</li>
-                    </ul>
-                  
-                </section>
-              
-                <section>
-                  <h3>
-                    
-                      IT Operations Engineer at <a href="https://www.hudsonrivertrading.com/">Hudson River Trading</a>
-                    
-                  </h3>
-                  
-                    <p class="section-label">2023 - 2024</p>
-                  
-                  <p>Systems Administrator and team lead for US region.</p>
-                  
-                    <ul>
-                      <li>Administration of Google Workspace, Jira, Active Directory, Zoom, Okta, OpenStack and Slack.</li><li>Owned user account and hardware onboarding process for US region</li><li>Wrote script in Bash to automate user information collection and group management in Linux.</li>
-                    </ul>
-                  
-                </section>
-              
-                <section>
-                  <h3>
-                    
-                      IT Field Support Engineer at <a href="https://www.infor.com/">Infor Global Solutions</a>
-                    
-                  </h3>
-                  
-                    <p class="section-label">2022 - 2023</p>
-                  
-                  <p>Level 1 and 2 support for Infor core employees and EVIP employees. MacOS technician</p>
-                  
-                    <ul>
-                      <li>Supported Windows, Linux, and macOS workstations across the organization.</li><li>Wrote script in Python and Bash for improving user account integrity in macOS.</li><li>Handled Active Directory / Windows Server tickets which include managing user’s permissions, group management, group policy management, file server creation, etc.</li>
-                    </ul>
-                  
-                </section>
-              
-                <section>
-                  <h3>
-                    
-                      Technical Support Associate at <a href="https://aws.amazon.com/">Amazon Web Services</a>
-                    
-                  </h3>
-                  
-                    <p class="section-label">2021 - 2022</p>
-                  
-                  <p>Level 1 and 2 support for AWS employees.</p>
-                  
-                    <ul>
-                      <li>Administration and support of Windows Server AD, DFS, Print Services, and SCCM.</li><li>Wrote batch script to automate Slack hardware acceleration disabling.</li><li>Improved technical support request process to no longer cause conflicts when users with the same name would call.</li>
-                    </ul>
-                  
-                </section>
-              
-            </section>
-          
+      <section>
+        <h2>Skills</h2>
+        <p><strong>Languages:</strong> Python, TypeScript, JavaScript, SQL, Bash, PowerShell</p>
+        <p><strong>Frameworks:</strong> FastAPI, React, Node.js (Express)</p>
+        <p><strong>APIs and integrations:</strong> REST, ODBC, LDAP, MCP, ServiceNow API, Microsoft Graph, Slack API</p>
+        <p><strong>Identity and access:</strong> Entra ID, Okta, Active Directory, LDAP</p>
+        <p><strong>Platforms:</strong> Linux (RHEL), Windows Server, SQL Server, nginx, Citrix, Google Workspace</p>
+      </section>
 
-          
-            <section>
-              <h2 class="section-heading">Projects</h2>
-              
-                <section>
-                  <h3>
-                    
-                      <a href="https://github.com/SlayAndPlay/secureTokenManager">Secure Token Manager</a>
-                    
-                  </h3>
-                  <p>An app written in Python and Bash for enabling secure token in macOS, thereby improving system integrity and allowing for encryption of user data.</p>
-                  
-                    <ul>
-                      <li>Deployed to over 1000 devices in the organization.</li>
-                    </ul>
-                  
-                </section>
-              
-                <section>
-                  <h3>
-                    
-                      <a href="https://github.com/SlayAndPlay/Aliens_Down">Aliens Down</a>
-                    
-                  </h3>
-                  <p>A space invaders inspired game written in Python that utilizes the Pygame library and physics for collision.</p>
-                  
-                    <ul>
-                      <li>Pick up and play game.</li>
-                    </ul>
-                  
-                </section>
-              
-                <section>
-                  <h3>
-                    
-                      <a href="https://perezfamily.dev">Portfolio Website</a>
-                    
-                  </h3>
-                  <p>A portfolio website built using HTML, CSS, and JavaScript. It showcases my work experience, projects, and skills.</p>
-                  
-                    <ul>
-                      <li>Responsive design for mobile and desktop.</li>
-                    </ul>
-                  
-                </section>
-              
-            </section>
-          
-        </main>
+      <section>
+        <h2>Education</h2>
+        <div class="row">
+          <h3>BS, Management Information Systems, Rutgers University</h3>
+          <span>Sep 2016 – May 2018</span>
+        </div>
+        <p>GPA: 3.72</p>
+      </section>
 
-        <!-- Sidebar Section -->
-        <aside>
-          
+      <section>
+        <h2>Certifications</h2>
+        <div class="row">
+          <p><strong>Jamf 200:</strong> Jamf Certified Technician</p>
+          <span>Aug 2023</span>
+        </div>
+        <div class="row">
+          <p><strong>RHCSA:</strong> Red Hat Certified System Administrator</p>
+          <span>May 2023</span>
+        </div>
+        <div class="row">
+          <p><strong>MTA in Databases:</strong> Microsoft Technology Associate in T-SQL</p>
+          <span>Sep 2020</span>
+        </div>
+      </section>
 
-          
-            <section>
-              <h2 class="section-heading">Volunteer Experience</h2>
-              
-                <section>
-                  <h3>
-                    
-                      ESL Teacher at <a href="https://www.plainfieldlibrary.info/">Union County Library System</a>
-                    
-                  </h3>
-                  
-                    <p class="section-label">2013 - 2014</p>
-                  
-                  <p>Taught English as a second language to adults and children. Graded homework and provided feedback.</p>
-                  
-                </section>
-              
-            </section>
-          
-        </aside>
-      </div>
-    </div>
+      <section>
+        <h2>Personal projects</h2>
+        <p><strong><a href="https://github.com/SlayAndPlay/secureTokenManager">macOS Secure Token Manager</a>:</strong> An app for enabling secure token, which makes hard drive encryption possible. Deployed to over 1,000 devices. Bash, Python.</p>
+        <p><strong>LDAP/Google Apps Manager Wrapper:</strong> Consolidates user and group data into a single view, saving time and mouse clicks. Bash.</p>
+      </section>
+    </main>
     <script src="js/app.js"></script>
   </body>
 </html>

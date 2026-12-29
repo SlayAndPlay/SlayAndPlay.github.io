@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+
+# Resume PDF: contains a phone number, so keep it out of the public repo
+*.pdf
+
+# Original headshots (the site uses portfolio_media/headshot.jpg)
+portfolio_media/FullSizeRender_*
+portfolio_media/IMG_*
+
+# OS and editor files
+.DS_Store
+.vscode/
+.idea/
