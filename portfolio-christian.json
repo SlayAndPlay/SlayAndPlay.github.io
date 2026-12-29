@@ -22,6 +22,7 @@
       "before_seconds": 3,
       "after_label": "0.3 sec",
       "after_seconds": 0.3,
+      "saved": "Saves about 65 hours a year",
       "live": true
     },
     {
@@ -29,21 +30,23 @@
       "before_label": "45 min",
       "before_seconds": 2700,
       "after_label": "10 min",
-      "after_seconds": 600
+      "after_seconds": 600,
+      "saved": "Saves about 440 hours a year across three regions"
     },
     {
       "title": "Updating hardware inventory",
       "before_label": "1 hour",
       "before_seconds": 3600,
       "after_label": "Under 5 min",
-      "after_seconds": 300
+      "after_seconds": 300,
+      "saved": "Saves about 48 hours a year"
     }
   ],
   "work_experience": [
     {
       "company": "Millennium Management",
       "portfolio_highlights": [
-        "Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations. It saves 213 hours a year.",
+        "Built the start-of-day pipeline: custom Express APIs pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations. It saves about 440 hours a year across three regions.",
         "Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.",
         "Secured these apps with Entra ID single sign-on and JWT validation, and deployed the Health Dashboard as a Windows service behind nginx with TLS."
       ],
@@ -53,10 +56,10 @@
       "start_date": "Jul 2024",
       "end_date": "Present",
       "highlights": [
-        "Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving 213 hours a year.",
+        "Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving about 440 hours a year across three regions.",
         "Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.",
         "Rebuilt the Health Dashboard as a React and TypeScript app with a FastAPI backend that pulls from a dozen enterprise systems over REST, ODBC, and LDAP, adding Microsoft Defender compliance, Unix groups, admin account status, and one-click user contact.",
-        "Cut dashboard lookups from about 3 seconds to 300 ms and ended the old dashboard’s weekday outages.",
+        "Cut dashboard lookups from about 3 seconds to 300 ms, saving about 65 hours a year, and ended weekday outages that added up to more than 60 hours of downtime a year.",
         "Secured these apps with Entra ID single sign-on and JWT validation, and deployed the dashboard as a Windows service behind nginx with TLS."
       ]
     },
@@ -69,7 +72,7 @@
       "end_date": "Mar 2024",
       "highlights": [
         "Developed a CLI tool that put our admin platforms’ APIs behind a single entry point, so common tasks no longer meant navigating separate sites and teammates could build it into their own tools.",
-        "Built Slack workflows that updated our hardware inventory spreadsheet through the CMDB API, letting the team log changes with an emoji reaction instead of by hand and cutting a 1-hour weekly task to under 5 minutes.",
+        "Built Slack workflows that updated our hardware inventory spreadsheet through the CMDB API, letting the team log changes with an emoji reaction instead of by hand and cutting a 1-hour weekly task to under 5 minutes and saving about 48 hours a year.",
         "Administered Google Workspace, Jira, Active Directory, Zoom, Okta, and OpenStack.",
         "Owned user account and hardware onboarding process for US region."
       ]
@@ -142,7 +145,7 @@
       },
       {
         "title": "The result",
-        "text": "The weekday outages are gone, which made the biggest difference to the teams using it. Lookups take about 0.3 seconds, and the dashboard gets about 350 visits a day."
+        "text": "The weekday outages are gone, which made the biggest difference. They added up to more than 60 hours of downtime a year for teams in every region. Lookups take about 0.3 seconds. At about 350 visits a day, that saves around 65 hours a year."
       }
     ]
   },
@@ -157,11 +160,11 @@
       "diagram": "portfolio_media/support-dashboard.svg"
     },
     {
-      "title": "Home Linux Lab",
-      "summary": "A lab I run at home to learn how Linux and Kubernetes systems are kept healthy. Ansible sets up and patches the servers, Prometheus monitors them, and PagerDuty alerts me when something critical breaks.",
+      "title": "Linux Lab",
+      "summary": "A personal lab I run to learn how Linux and Kubernetes systems are kept healthy. Ansible sets up and patches the servers, Prometheus monitors them, and PagerDuty alerts me when something critical breaks.",
       "tools": "AlmaLinux, Ansible, Kubernetes, Prometheus, PagerDuty",
       "url": "",
-      "diagram": "portfolio_media/home-lab.svg"
+      "diagram": "portfolio_media/linux-lab.svg"
     },
     {
       "title": "macOS Secure Token Manager",
@@ -172,7 +175,7 @@
     },
     {
       "title": "LDAP/Google Apps Manager Wrapper",
-      "summary": "Brings user and group data into a single view. It saved our US team of five about 5 minutes on each incident.",
+      "summary": "Brings user and group data into a single view. It saved our US team of five about 500 hours a year.",
       "tools": "Bash",
       "url": "",
       "diagram": "portfolio_media/ldap-gam-wrapper.svg"
@@ -184,7 +187,7 @@
     { "name": "APIs and integrations", "items": ["REST", "ODBC", "LDAP", "MCP", "ServiceNow API", "Microsoft Graph", "Slack API"] },
     { "name": "Identity and access", "items": ["Entra ID", "Okta", "Active Directory", "LDAP"] },
     { "name": "Platforms", "items": ["Linux (RHEL)", "Windows Server", "SQL Server", "nginx", "Citrix", "Google Workspace"] },
-    { "name": "Home lab", "items": ["Kubernetes", "Ansible", "Prometheus", "PagerDuty"] }
+    { "name": "Linux lab", "items": ["Kubernetes", "Ansible", "Prometheus", "PagerDuty"] }
   ],
   "certifications": [
     { "name": "Jamf 200", "detail": "Jamf Certified Technician", "date": "Aug 2023" },

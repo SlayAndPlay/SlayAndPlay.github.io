@@ -20,9 +20,9 @@
     <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Mona+Sans:wdth,wght@75..125,200..900&display=swap">
     <link rel="stylesheet" href="css/modern_normalize.css">
 
-    <link rel="icon" href="/favicon.ico" sizes="any">
-    <link rel="icon" href="/icon.svg" type="image/svg+xml">
-    <link rel="apple-touch-icon" sizes="180x180" href="/icon.png">
+    <link rel="icon" href="/favicon.ico?v=2" sizes="32x32">
+    <link rel="icon" href="/icon.svg?v=2" type="image/svg+xml">
+    <link rel="apple-touch-icon" sizes="180x180" href="/icon.png?v=2">
     <link rel="manifest" href="/site.webmanifest">    <link rel="stylesheet" href="css/resume.css">
   </head>
   <body>
@@ -50,10 +50,10 @@
         </div>
         <p class="place">New York, NY</p>
         <ul>
-          <li>Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving 213 hours a year.</li>
+          <li>Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving about 440 hours a year across three regions.</li>
           <li>Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.</li>
           <li>Rebuilt the Health Dashboard as a React and TypeScript app with a FastAPI backend that pulls from a dozen enterprise systems over REST, ODBC, and LDAP, adding Microsoft Defender compliance, Unix groups, admin account status, and one-click user contact.</li>
-          <li>Cut dashboard lookups from about 3 seconds to 300 ms and ended the old dashboard’s weekday outages.</li>
+          <li>Cut dashboard lookups from about 3 seconds to 300 ms, saving about 65 hours a year, and ended weekday outages that added up to more than 60 hours of downtime a year.</li>
           <li>Secured these apps with Entra ID single sign-on and JWT validation, and deployed the dashboard as a Windows service behind nginx with TLS.</li>
         </ul>
       </article>
@@ -65,7 +65,7 @@
         <p class="place">New York, NY</p>
         <ul>
           <li>Developed a CLI tool that put our admin platforms’ APIs behind a single entry point, so common tasks no longer meant navigating separate sites and teammates could build it into their own tools.</li>
-          <li>Built Slack workflows that updated our hardware inventory spreadsheet through the CMDB API, letting the team log changes with an emoji reaction instead of by hand and cutting a 1-hour weekly task to under 5 minutes.</li>
+          <li>Built Slack workflows that updated our hardware inventory spreadsheet through the CMDB API, letting the team log changes with an emoji reaction instead of by hand and cutting a 1-hour weekly task to under 5 minutes and saving about 48 hours a year.</li>
           <li>Administered Google Workspace, Jira, Active Directory, Zoom, Okta, and OpenStack.</li>
           <li>Owned user account and hardware onboarding process for US region.</li>
         </ul>
@@ -123,7 +123,7 @@
         <p><strong>APIs and integrations:</strong> REST, ODBC, LDAP, MCP, ServiceNow API, Microsoft Graph, Slack API</p>
         <p><strong>Identity and access:</strong> Entra ID, Okta, Active Directory, LDAP</p>
         <p><strong>Platforms:</strong> Linux (RHEL), Windows Server, SQL Server, nginx, Citrix, Google Workspace</p>
-        <p><strong>Home lab:</strong> Kubernetes, Ansible, Prometheus, PagerDuty</p>
+        <p><strong>Linux lab:</strong> Kubernetes, Ansible, Prometheus, PagerDuty</p>
       </section>
 
       <section>
@@ -153,9 +153,9 @@
 
       <section>
         <h2>Personal projects</h2>
-        <p><strong>Home Linux Lab:</strong> A lab I run at home to learn how Linux and Kubernetes systems are kept healthy. Ansible sets up and patches the servers, Prometheus monitors them, and PagerDuty alerts me when something critical breaks. AlmaLinux, Ansible, Kubernetes, Prometheus, PagerDuty.</p>
+        <p><strong>Linux Lab:</strong> A personal lab I run to learn how Linux and Kubernetes systems are kept healthy. Ansible sets up and patches the servers, Prometheus monitors them, and PagerDuty alerts me when something critical breaks. AlmaLinux, Ansible, Kubernetes, Prometheus, PagerDuty.</p>
         <p><strong>macOS Secure Token Manager:</strong> A script for enabling secure token, which makes hard drive encryption possible. Deployed to 500 Macs with Jamf. Bash.</p>
-        <p><strong>LDAP/Google Apps Manager Wrapper:</strong> Brings user and group data into a single view. It saved our US team of five about 5 minutes on each incident. Bash.</p>
+        <p><strong>LDAP/Google Apps Manager Wrapper:</strong> Brings user and group data into a single view. It saved our US team of five about 500 hours a year. Bash.</p>
       </section>
     </main>
     <script src="js/app.js"></script>

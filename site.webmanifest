@@ -1,6 +1,6 @@
 {
-  "name": "Portfolio",
-  "short_name": "Portfolio",
+  "name": "Christian Perez",
+  "short_name": "Christian",
   "icons": [
     {
       "src": "/icon-192x192.png",
@@ -15,7 +15,7 @@
       "purpose": "any"
     }
   ],
-  "theme_color": "#ffffff",
+  "theme_color": "#355e31",
   "background_color": "#ffffff",
   "display": "standalone"
 }

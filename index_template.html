@@ -40,6 +40,7 @@
         {% for item in time_saved %}
         <article class="saving"{% if item.live %} data-race{% endif %}>
           <h3>{{ item.title }}</h3>
+          {% if item.saved %}<p class="saved-year">{{ item.saved }}</p>{% endif %}
           <div class="bar-row">
             <span>Before</span>
             <span class="track"><span class="bar bar-before" data-seconds="{{ item.before_seconds }}" style="width: 100%"></span></span>

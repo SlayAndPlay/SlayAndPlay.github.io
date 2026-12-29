@@ -1,5 +1,5 @@
-<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="home-lab-title" font-family="Mona Sans, Segoe UI, system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
-  <title id="home-lab-title">Diagram: Ansible sets up Linux servers and Kubernetes, Prometheus monitors them, and PagerDuty sends critical alerts</title>
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="linux-lab-title" font-family="Mona Sans, Segoe UI, system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+  <title id="linux-lab-title">Diagram: Ansible sets up Linux servers and Kubernetes, Prometheus monitors them, and PagerDuty sends critical alerts</title>
   <rect width="560" height="420" fill="#355e31"/>
   <path d="M280 86V108M155 130V108H405V130M155 190V212H405V190M280 212V236M280 294V334" fill="none" stroke="#ffd0ae" stroke-width="3"/>
   <rect x="120" y="28" width="320" height="58" rx="6" fill="#ffd0ae"/>
