@@ -33,8 +33,7 @@ figure {
 }
 
 h1,
-h2,
-.footer-email {
+h2 {
   font-stretch: 125%;
   font-weight: 800;
   line-height: 1.05;
@@ -174,7 +173,7 @@ img {
 
 .hero h1 {
   max-width: 6em;
-  font-size: 3rem;
+  font-size: 2.25rem;
   font-weight: 900;
   line-height: 0.92;
   letter-spacing: -0.015em;
@@ -191,15 +190,6 @@ img {
 
 .hero-role {
   margin-top: 1.25rem;
-}
-
-.hero .button {
-  background: var(--peach);
-  color: var(--cobalt-deep);
-}
-
-.hero .button:hover {
-  background: #fff;
 }
 
 .hero-photo {
@@ -403,25 +393,24 @@ img {
 
 /* Footer */
 .footer {
+  padding-block: 2.5rem;
   background: var(--cobalt);
   color: #fff;
+  font-size: 0.9375rem;
+}
+
+.footer .wrap {
+  max-width: none;
 }
 
 .footer h2 {
-  margin-bottom: 1rem;
-  font-size: 1.35rem;
+  margin-bottom: 0.25rem;
+  font-size: 1rem;
   letter-spacing: 0;
 }
 
-.footer-email {
-  display: inline-block;
-  margin-bottom: 2rem;
-  color: var(--peach);
-  font-size: clamp(1.25rem, 5vw, 4rem);
-}
-
 .footer p {
-  margin-top: 2rem;
+  margin-top: 0.75rem;
 }
 
 @media (min-width: 48rem) {
@@ -437,7 +426,7 @@ img {
   }
 
   .hero h1 {
-    font-size: clamp(1.9rem, 4.72vw, max(4.62rem, 3.825vw));
+    font-size: clamp(2rem, 3.54vw, max(3.465rem, 2.87vw));
   }
 
   .hero-headline {
@@ -480,6 +469,22 @@ img {
 
   .photos img {
     height: clamp(18rem, 42vw, 34rem);
+  }
+}
+
+/* Two columns: an odd last project sits on its own row, picture beside text. */
+@media (min-width: 48rem) and (max-width: 71.99rem) {
+  .project:last-child:nth-child(odd):not(.project-plain) {
+    display: grid;
+    grid-column: 1 / -1;
+    grid-template-columns: subgrid;
+    align-items: center;
+  }
+}
+
+@media (min-width: 72rem) {
+  .project-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
   }
 }
 

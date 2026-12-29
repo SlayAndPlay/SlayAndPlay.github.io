@@ -1,0 +1,28 @@
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="ldap-gam-title" font-family="Mona Sans, Segoe UI, system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+  <title id="ldap-gam-title">Diagram: user and group data from LDAP and Google Apps Manager combined into one view in a terminal window</title>
+  <rect width="560" height="420" fill="#2b3fa3"/>
+  <path d="M110 100V136H280V172M360 100V136H280" fill="none" stroke="#ffd0ae" stroke-width="3"/>
+  <rect x="40" y="36" width="140" height="66" rx="6" fill="#ffd0ae"/>
+  <text x="110" y="77" fill="#161c3d">LDAP</text>
+  <rect x="200" y="36" width="320" height="66" rx="6" fill="#ffd0ae"/>
+  <text x="360" y="77" fill="#161c3d">Google Apps Manager</text>
+  <rect x="60" y="172" width="440" height="212" rx="10" fill="#fff"/>
+  <path d="M60 212V182a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V212Z" fill="#e8925f"/>
+  <g fill="#fff">
+    <circle cx="84" cy="192" r="6"/>
+    <circle cx="106" cy="192" r="6"/>
+    <circle cx="128" cy="192" r="6"/>
+  </g>
+  <g fill="none" stroke="#2b3fa3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="190" cy="258" r="13"/>
+    <path d="M164 304a26 26 0 0 1 52 0"/>
+    <circle cx="370" cy="258" r="13"/>
+    <path d="M344 304a26 26 0 0 1 52 0M314 302a20 20 0 0 1 21-20M426 302a20 20 0 0 0-21-20"/>
+    <circle cx="334" cy="264" r="9"/>
+    <circle cx="406" cy="264" r="9"/>
+  </g>
+  <g fill="#1a2768">
+    <text x="190" y="350">Users</text>
+    <text x="370" y="350">Groups</text>
+  </g>
+</svg>

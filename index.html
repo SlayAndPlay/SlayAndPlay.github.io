@@ -44,7 +44,9 @@
           </p>
         </div>
         <ul class="links">
-          <li><a class="button" href="mailto:christian@perezfamily.dev">Email me</a></li>
+          <li><a class="icon-link" href="mailto:christian@perezfamily.dev"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" role="img" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+</svg>Email</a></li>
           <li><a class="icon-link" href="https://github.com/SlayAndPlay"><svg aria-hidden="true"
      xmlns="http://www.w3.org/2000/svg"
      role="img"
@@ -79,7 +81,7 @@ LinkedIn</a></li>
           <article class="saving" data-race>
             <div>
               <h3>Checking a user’s account and devices</h3>
-              <p>I rebuilt a support dashboard with React, TypeScript and FastAPI. It pulls from a dozen enterprise systems.</p>
+              <p>I rebuilt the Health Dashboard with React, TypeScript and FastAPI. It pulls from a dozen enterprise systems.</p>
             </div>
             <div class="bars">
               <div class="bar-row">
@@ -149,7 +151,7 @@ LinkedIn</a></li>
             <ul>
               <li>Automated the start-of-day process with custom Express APIs that pull Citrix logging data from SQL Server and pass it to ServiceNow for ticketing and to an AI agent over MCP for investigations, cutting a 45-minute daily task to about 10 minutes and saving 213 hours a year.</li>
               <li>Built dashboards that track the impact of an AI agent by linking its activity to ServiceNow incidents, using Microsoft Graph.</li>
-              <li>Rebuilt an IT support dashboard as a React and TypeScript app with a FastAPI backend that pulls from a dozen enterprise systems over REST, ODBC, and LDAP, adding Microsoft Defender compliance, Unix groups, admin account status, and one-click user contact.</li>
+              <li>Rebuilt the Health Dashboard as a React and TypeScript app with a FastAPI backend that pulls from a dozen enterprise systems over REST, ODBC, and LDAP, adding Microsoft Defender compliance, Unix groups, admin account status, and one-click user contact.</li>
               <li>Cut dashboard lookups from about 3 seconds to 300 ms and ended weekday outages.</li>
               <li>Secured these apps with Entra ID single sign-on and JWT validation, and deployed the dashboard as a Windows service behind nginx with TLS.</li>
             </ul>
@@ -244,7 +246,7 @@ LinkedIn</a></li>
     <text x="280" y="388" font-size="21" font-weight="500">A dozen enterprise systems</text>
   </g>
 </svg>              <div>
-                <h3>IT Support Dashboard</h3>
+                <h3>Health Dashboard</h3>
                 <p>A full-stack rebuild of a support tool at Millennium Management. It brings Microsoft Defender compliance, Unix groups and admin account status into one view, with one-click user contact, and it ended weekday outages.</p>
                 <p class="meta">Made with React, TypeScript, FastAPI, Entra ID, nginx</p>
               </div>
@@ -257,8 +259,35 @@ LinkedIn</a></li>
                 <p class="meta">Made with Bash, Python</p>
               </div>
             </article>
-            <article class="project project-plain">
-              <div>
+            <article class="project">
+<svg class="diagram" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 420" role="img" aria-labelledby="ldap-gam-title" font-family="Mona Sans, Segoe UI, system-ui, sans-serif" font-size="23" font-weight="600" text-anchor="middle">
+  <title id="ldap-gam-title">Diagram: user and group data from LDAP and Google Apps Manager combined into one view in a terminal window</title>
+  <rect width="560" height="420" fill="#2b3fa3"/>
+  <path d="M110 100V136H280V172M360 100V136H280" fill="none" stroke="#ffd0ae" stroke-width="3"/>
+  <rect x="40" y="36" width="140" height="66" rx="6" fill="#ffd0ae"/>
+  <text x="110" y="77" fill="#161c3d">LDAP</text>
+  <rect x="200" y="36" width="320" height="66" rx="6" fill="#ffd0ae"/>
+  <text x="360" y="77" fill="#161c3d">Google Apps Manager</text>
+  <rect x="60" y="172" width="440" height="212" rx="10" fill="#fff"/>
+  <path d="M60 212V182a10 10 0 0 1 10-10H490a10 10 0 0 1 10 10V212Z" fill="#e8925f"/>
+  <g fill="#fff">
+    <circle cx="84" cy="192" r="6"/>
+    <circle cx="106" cy="192" r="6"/>
+    <circle cx="128" cy="192" r="6"/>
+  </g>
+  <g fill="none" stroke="#2b3fa3" stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="190" cy="258" r="13"/>
+    <path d="M164 304a26 26 0 0 1 52 0"/>
+    <circle cx="370" cy="258" r="13"/>
+    <path d="M344 304a26 26 0 0 1 52 0M314 302a20 20 0 0 1 21-20M426 302a20 20 0 0 0-21-20"/>
+    <circle cx="334" cy="264" r="9"/>
+    <circle cx="406" cy="264" r="9"/>
+  </g>
+  <g fill="#1a2768">
+    <text x="190" y="350">Users</text>
+    <text x="370" y="350">Groups</text>
+  </g>
+</svg>              <div>
                 <h3>LDAP/Google Apps Manager Wrapper</h3>
                 <p>Consolidates user and group data into a single view, saving time and mouse clicks.</p>
                 <p class="meta">Made with Bash</p>
@@ -344,9 +373,11 @@ LinkedIn</a></li>
 
     <footer class="band footer">
       <div class="wrap">
-        <h2>Get in touch</h2>
-        <a class="footer-email" href="mailto:christian@perezfamily.dev">christian@perezfamily.dev</a>
+        <h2>Contact</h2>
         <ul class="links">
+          <li><a class="icon-link" href="mailto:christian@perezfamily.dev"><svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" role="img" width="16" height="16" fill="currentColor" class="bi bi-envelope" viewBox="0 0 16 16">
+  <path d="M0 4a2 2 0 0 1 2-2h12a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2H2a2 2 0 0 1-2-2zm2-1a1 1 0 0 0-1 1v.217l7 4.2 7-4.2V4a1 1 0 0 0-1-1zm13 2.383-4.708 2.825L15 11.105zm-.034 6.876-5.64-3.471L8 9.583l-1.326-.795-5.64 3.47A1 1 0 0 0 2 13h12a1 1 0 0 0 .966-.741M1 11.105l4.708-2.897L1 5.383z"/>
+</svg>christian@perezfamily.dev</a></li>
           <li><a class="icon-link" href="https://github.com/SlayAndPlay"><svg aria-hidden="true"
      xmlns="http://www.w3.org/2000/svg"
      role="img"

@@ -27,7 +27,7 @@
         </div>
         <ul class="links">
           {% if contact.email %}
-          <li><a class="button" href="mailto:{{ contact.email }}">Email me</a></li>
+          <li><a class="icon-link" href="mailto:{{ contact.email }}">{% include "img/envelope.svg" %}Email</a></li>
           {% endif %}
           {% for link in social_links %}
           <li><a class="icon-link" href="{{ link.url }}">{{ link.svg_data | safe }}{{ link.label }}</a></li>
@@ -184,9 +184,9 @@
 
     <footer class="band footer">
       <div class="wrap">
-        <h2>Get in touch</h2>
-        <a class="footer-email" href="mailto:{{ contact.email }}">{{ contact.email }}</a>
+        <h2>Contact</h2>
         <ul class="links">
+          <li><a class="icon-link" href="mailto:{{ contact.email }}">{% include "img/envelope.svg" %}{{ contact.email }}</a></li>
           {% for link in social_links %}
           <li><a class="icon-link" href="{{ link.url }}">{{ link.svg_data | safe }}{{ link.label }}</a></li>
           {% endfor %}
