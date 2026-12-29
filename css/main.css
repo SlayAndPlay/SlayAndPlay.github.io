@@ -1,4 +1,5 @@
-/* Forest green leads, peach comes from the sunset photo. */
+/* Colour balance is roughly 60-30-10: white leads, forest green supports, and
+   peach is the accent. Peach fills one section only (time saved). */
 :root {
   --forest: #355e31;
   --forest-deep: #1f3b1d;
@@ -374,7 +375,7 @@ img {
 
 /* Travel */
 .travel {
-  background: var(--peach);
+  padding-top: 0;
 }
 
 .photos {
